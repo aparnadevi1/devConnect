@@ -1,0 +1,18 @@
+{
+  "name": "devconnectserver",
+  "version": "1.0.0",
+  "description": "where devs connect",
+  "main": "index.js",
+  "scripts": {
+    "start":"node src/app.js",
+   "dev":"nodemon src/app.js"
+  },
+  "keywords": [
+    "nodejs"
+  ],
+  "author": "Aparna",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
